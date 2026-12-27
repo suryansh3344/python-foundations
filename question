@@ -1,0 +1,12 @@
+a = int(input("tell your minute is   :- "))
+
+hour = a//60
+minute = a%60
+
+print(f"hour{hour}")
+print(f"minute{minute}")
+
+
+
+
+
